@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "trainings",
+  "info": {
+    "singularName": "training",
+    "pluralName": "trainings",
+    "displayName": "Training"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "CourseName": {
+      "type": "string"
+    },
+    "CourseFee": {
+      "type": "string"
+    },
+    "TrackName": {
+      "type": "string"
+    },
+    "Programe": {
+      "type": "string"
+    }
+  }
+}
