@@ -551,10 +551,10 @@ export interface ApiTeamTeam extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    Image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::team.team'> &
       Schema.Attribute.Private;
+    Photo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     Position: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     Teamname: Schema.Attribute.String;
