@@ -29,6 +29,9 @@
     },
     "CTA": {
       "type": "string"
+    },
+    "Link": {
+      "type": "string"
     }
   }
 }
