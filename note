@@ -1,0 +1,209 @@
+Request URL
+https://jeta-cms.onrender.com/content-manager/collection-types/api::team.team/actions/publish
+Request method
+POST
+Status code
+200 OK
+Remote address
+216.24.57.18:443
+Referrer policy
+same-origin
+
+
+response
+{
+    "data": {
+        "id": 2,
+        "documentId": "wd7vhez6vmwu5sqasp2kpc12",
+        "Teamname": "Mrs. Joy N. ADETIBA ",
+        "Position": "Managing Director ",
+        "createdAt": "2026-12-14T13:51:55.394Z",
+        "updatedAt": "2026-12-14T13:51:55.394Z",
+        "publishedAt": "2026-12-14T13:51:55.491Z",
+        "locale": null,
+        "createdBy": {
+            "id": 1,
+            "firstname": "Afuwape",
+            "lastname": "Oluwabukola",
+            "username": null,
+            "email": "afuwapeoluwabukola23@gmail.com",
+            "isActive": true
+        },
+        "updatedBy": {
+            "id": 1,
+            "firstname": "Afuwape",
+            "lastname": "Oluwabukola",
+            "username": null,
+            "email": "afuwapeoluwabukola23@gmail.com",
+            "isActive": true
+        },
+        "localizations": [],
+        "Photo": {
+            "id": 1,
+            "documentId": "n74h6ijt2yjww3fcftg11a1o",
+            "name": "1132d15e7b07a3527b7f3c745289062b.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 735,
+            "height": 908,
+            "formats": {
+                "thumbnail": {
+                    "name": "thumbnail_1132d15e7b07a3527b7f3c745289062b.jpg",
+                    "hash": "thumbnail_1132d15e7b07a3527b7f3c745289062b_0d6f95c756",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 126,
+                    "height": 156,
+                    "size": 5.27,
+                    "sizeInBytes": 5271,
+                    "url": "/uploads/thumbnail_1132d15e7b07a3527b7f3c745289062b_0d6f95c756.jpg"
+                },
+                "medium": {
+                    "name": "medium_1132d15e7b07a3527b7f3c745289062b.jpg",
+                    "hash": "medium_1132d15e7b07a3527b7f3c745289062b_0d6f95c756",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 607,
+                    "height": 750,
+                    "size": 49.32,
+                    "sizeInBytes": 49324,
+                    "url": "/uploads/medium_1132d15e7b07a3527b7f3c745289062b_0d6f95c756.jpg"
+                },
+                "small": {
+                    "name": "small_1132d15e7b07a3527b7f3c745289062b.jpg",
+                    "hash": "small_1132d15e7b07a3527b7f3c745289062b_0d6f95c756",
+                    "ext": ".jpg",
+                    "mime": "image/jpeg",
+                    "path": null,
+                    "width": 405,
+                    "height": 500,
+                    "size": 28.03,
+                    "sizeInBytes": 28031,
+                    "url": "/uploads/small_1132d15e7b07a3527b7f3c745289062b_0d6f95c756.jpg"
+                }
+            },
+            "hash": "1132d15e7b07a3527b7f3c745289062b_0d6f95c756",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 56.18,
+            "url": "/uploads/1132d15e7b07a3527b7f3c745289062b_0d6f95c756.jpg",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "folderPath": "/",
+            "createdAt": "2026-12-14T13:51:43.685Z",
+            "updatedAt": "2026-12-14T13:51:43.685Z",
+            "publishedAt": "2026-12-14T13:51:43.686Z",
+            "locale": null,
+            "folder": null
+        },
+        "status": "published"
+    },
+    "meta": {
+        "availableLocales": [],
+        "availableStatus": [
+            {
+                "id": 1,
+                "documentId": "wd7vhez6vmwu5sqasp2kpc12",
+                "locale": null,
+                "updatedAt": "2026-12-14T13:51:55.394Z",
+                "createdAt": "2026-12-14T13:51:55.394Z",
+                "publishedAt": null,
+                "createdBy": {
+                    "id": 1,
+                    "firstname": "Afuwape",
+                    "lastname": "Oluwabukola",
+                    "email": "afuwapeoluwabukola23@gmail.com"
+                },
+                "updatedBy": {
+                    "id": 1,
+                    "firstname": "Afuwape",
+                    "lastname": "Oluwabukola",
+                    "email": "afuwapeoluwabukola23@gmail.com"
+                }
+            }
+        ]
+    }
+}
+
+
+Request URL
+https://jeta-cms.onrender.com/content-manager/preview/url/api::team.team?documentId=wd7vhez6vmwu5sqasp2kpc12&locale=&status=published
+Request method
+GET
+Status code
+404 Not Found
+Remote address
+216.24.57.18:443
+Referrer policy
+same-origin
+
+
+{
+    "data": null,
+    "error": {
+        "status": 404,
+        "name": "NotFoundError",
+        "message": "Preview config not found",
+        "details": {}
+    }
+}
+
+
+Request URL
+https://jeta-cms.onrender.com/i18n/ai-localization-jobs/collection-types/api::team.team/wd7vhez6vmwu5sqasp2kpc12
+Request method
+GET
+Status code
+404 Not Found
+Remote address
+216.24.57.18:443
+Referrer policy
+same-origin
+
+{
+    "data": null,
+    "error": {
+        "status": 404,
+        "name": "NotFoundError",
+        "message": "Not Found",
+        "details": {}
+    }
+}
+
+
+Request URL
+https://jeta-cms.onrender.com/api/teams
+Request method
+GET
+Status code
+403 Forbidden
+Remote address
+216.24.57.18:443
+Referrer policy
+strict-origin-when-cross-origin
+
+{
+    "data": null,
+    "error": {
+        "status": 403,
+        "name": "ForbiddenError",
+        "message": "Forbidden",
+        "details": {}
+    }
+}
+
+
+Database	Size	Privileged Users	Actions
+jetacoms_jeta-cms	8 KB	
+jetacoms_admin	
+admin@26
+
+
+https://jeta-cms.onrender.com/admin/content-manager/collection-types/api::team.team?pageSize=10
+
+afuwapeoluwabukola23@gmail.com
+Sacrod@94
