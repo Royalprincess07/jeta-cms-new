@@ -200,10 +200,10 @@ strict-origin-when-cross-origin
 Database	Size	Privileged Users	Actions
 jetacoms_jeta-cms	8 KB	
 jetacoms_admin	
-admin@26
+[Database credential removed.]
 
 
 https://jeta-cms.onrender.com/admin/content-manager/collection-types/api::team.team?pageSize=10
 
-afuwapeoluwabukola23@gmail.com
-Sacrod@94
+[Admin credentials removed. Rotate the exposed admin password immediately.]
+

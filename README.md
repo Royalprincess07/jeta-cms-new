@@ -1,69 +1,49 @@
-# 🚀 Getting started with Strapi
+# JETA Communications CMS
 
-Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
+This Strapi 5 application manages JETA Communications website content.
 
-### `develop`
+## Local development
 
-Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
+Install dependencies and start the development server:
 
-```
+```sh
+npm install
 npm run develop
-# or
-yarn develop
 ```
 
-### `start`
+By default, local development uses SQLite at `.tmp/data.db`.
 
-Start your Strapi application with autoReload disabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-start)
+## Production database on cPanel
 
+The project supports MySQL/MariaDB. Install dependencies with `npm ci`, then set these environment variables in the hosting platform. Do not commit real credentials:
+
+```dotenv
+DATABASE_CLIENT=mysql
+DATABASE_HOST=<host supplied by cPanel>
+DATABASE_PORT=3306
+DATABASE_NAME=jetacoms_jeta-cms
+DATABASE_USERNAME=jetacoms_admin
+DATABASE_PASSWORD=<database user's password>
+DATABASE_SSL=false
+DATABASE_POOL_MIN=0
+DATABASE_POOL_MAX=5
 ```
-npm run start
-# or
-yarn start
-```
 
-### `build`
+Use the MySQL host shown by cPanel and enable remote MySQL access for the Render service if the host requires an allowlist. The database user must have privileges on this database. A newly created empty database is initialized by Strapi when the app starts; existing content in Render's SQLite database will not be copied automatically. Export and import that content before switching production traffic if it needs to be retained.
 
-Build your admin panel. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-build)
+Set the app's existing Strapi secrets (`APP_KEYS`, `API_TOKEN_SALT`, `ADMIN_JWT_SECRET`, `TRANSFER_TOKEN_SALT`, `JWT_SECRET`, and `ENCRYPTION_KEY`) as secure hosting environment variables too. Keep the same values across restarts and deployments.
 
-```
+## Public content API
+
+Published entries can be fetched without an API token at `GET /api/teams`, `/api/galleries`, `/api/services`, `/api/trainings`, and `/api/hs`. For related media, request a populate parameter, for example `/api/teams?populate=Photo`. Draft entries and write operations remain protected.
+
+## Uploaded media
+
+The current upload provider is Strapi's local provider (`public/uploads`). A database stores media metadata, not image bytes. Keep `public/uploads` on persistent storage (for example a Render persistent disk mounted at that path) or configure a durable object storage provider before relying on uploaded images in production.
+
+## Build and start
+
+```sh
 npm run build
-# or
-yarn build
+npm run start
 ```
-
-## ⚙️ Deployment
-
-Strapi gives you many possible deployment options for your project including [Strapi Cloud](https://cloud.strapi.io). Browse the [deployment section of the documentation](https://docs.strapi.io/dev-docs/deployment) to find the best solution for your use case.
-
-```
-yarn strapi deploy
-```
-
-## 📚 Learn more
-
-- [Resource center](https://strapi.io/resource-center) - Strapi resource center.
-- [Strapi documentation](https://docs.strapi.io) - Official Strapi documentation.
-- [Strapi tutorials](https://strapi.io/tutorials) - List of tutorials made by the core team and the community.
-- [Strapi blog](https://strapi.io/blog) - Official Strapi blog containing articles made by the Strapi team and the community.
-- [Changelog](https://strapi.io/changelog) - Find out about the Strapi product updates, new features and general improvements.
-
-Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/strapi). Your feedback and contributions are welcome!
-
-## ✨ Community
-
-- [Discord](https://discord.strapi.io) - Come chat with the Strapi community including the core team.
-- [Forum](https://forum.strapi.io/) - Place to discuss, ask questions and find answers, show your Strapi project and get feedback or just talk with other Community members.
-- [Awesome Strapi](https://github.com/strapi/awesome-strapi) - A curated list of awesome things related to Strapi.
-
----
-
-<sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
-
-## Project Information
-
-JETA Communications TechHub CMS.
-
-This project manages website content using Strapi CMS.
-
-Repository: jeta-cms-new
