@@ -6,7 +6,7 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database 
 
   if (env('NODE_ENV') === 'production' && client === 'sqlite') {
     throw new Error(
-      'Production is configured to use SQLite. Set DATABASE_CLIENT=mysql and provide the cPanel MySQL connection settings before starting Strapi.'
+      'Production is configured to use SQLite. Set DATABASE_CLIENT to postgres or mysql and provide persistent database connection settings before starting Strapi.'
     );
   }
 
@@ -47,7 +47,7 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database 
         },
         schema: env('DATABASE_SCHEMA', 'public'),
       },
-      pool: { min: env.int('DATABASE_POOL_MIN', 2), max: env.int('DATABASE_POOL_MAX', 10) },
+      pool: { min: env.int('DATABASE_POOL_MIN', 0), max: env.int('DATABASE_POOL_MAX', 5) },
     },
     sqlite: {
       connection: {
