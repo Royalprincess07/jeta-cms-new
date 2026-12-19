@@ -4,6 +4,12 @@ import type { Core } from '@strapi/strapi';
 const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database => {
   const client = env('DATABASE_CLIENT', 'sqlite');
 
+  if (env('NODE_ENV') === 'production' && client === 'sqlite') {
+    throw new Error(
+      'Production is configured to use SQLite. Set DATABASE_CLIENT=mysql and provide the cPanel MySQL connection settings before starting Strapi.'
+    );
+  }
+
   const connections = {
     mysql: {
       connection: {
